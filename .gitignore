@@ -1,0 +1,5 @@
+node_modules/
+dist/
+data/jobs_raw/
+data/tailored_resumes/
+.env

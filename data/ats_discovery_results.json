@@ -1,0 +1,170 @@
+{
+  "razorpay": {
+    "platform": "none",
+    "slug": null
+  },
+  "postman": {
+    "platform": "greenhouse",
+    "slug": "postman"
+  },
+  "notion": {
+    "platform": "none",
+    "slug": null
+  },
+  "figma": {
+    "platform": "greenhouse",
+    "slug": "figma"
+  },
+  "airtable": {
+    "platform": "greenhouse",
+    "slug": "airtable"
+  },
+  "vercel": {
+    "platform": "greenhouse",
+    "slug": "vercel"
+  },
+  "stripe": {
+    "platform": "greenhouse",
+    "slug": "stripe"
+  },
+  "ramp": {
+    "platform": "none",
+    "slug": null
+  },
+  "scaleai": {
+    "platform": "greenhouse",
+    "slug": "scaleai"
+  },
+  "perplexityai": {
+    "platform": "none",
+    "slug": null
+  },
+  "anthropic": {
+    "platform": "greenhouse",
+    "slug": "anthropic"
+  },
+  "databricks": {
+    "platform": "greenhouse",
+    "slug": "databricks"
+  },
+  "miro": {
+    "platform": "none",
+    "slug": null
+  },
+  "discord": {
+    "platform": "greenhouse",
+    "slug": "discord"
+  },
+  "canva": {
+    "platform": "none",
+    "slug": null
+  },
+  "phonepe": {
+    "platform": "greenhouse",
+    "slug": "phonepe"
+  },
+  "meesho": {
+    "platform": "lever",
+    "slug": "meesho"
+  },
+  "cred": {
+    "platform": "lever",
+    "slug": "cred"
+  },
+  "groww": {
+    "platform": "greenhouse",
+    "slug": "groww"
+  },
+  "chargebee": {
+    "platform": "none",
+    "slug": null
+  },
+  "freshworks": {
+    "platform": "lever",
+    "slug": "freshworks"
+  },
+  "browserstack": {
+    "platform": "none",
+    "slug": null
+  },
+  "innovaccer": {
+    "platform": "none",
+    "slug": null
+  },
+  "clevertap": {
+    "platform": "none",
+    "slug": null
+  },
+  "hasura": {
+    "platform": "none",
+    "slug": null
+  },
+  "whatfix": {
+    "platform": "none",
+    "slug": null
+  },
+  "cashfree": {
+    "platform": "none",
+    "slug": null
+  },
+  "darwinbox": {
+    "platform": "none",
+    "slug": null
+  },
+  "rocketlane": {
+    "platform": "none",
+    "slug": null
+  },
+  "juspay": {
+    "platform": "none",
+    "slug": null
+  },
+  "neysa": {
+    "platform": "none",
+    "slug": null
+  },
+  "kreditbee": {
+    "platform": "none",
+    "slug": null
+  },
+  "skyrootaerospace": {
+    "platform": "none",
+    "slug": null
+  },
+  "sarvamai": {
+    "platform": "none",
+    "slug": null
+  },
+  "dhan": {
+    "platform": "none",
+    "slug": null
+  },
+  "emergent": {
+    "platform": "none",
+    "slug": null
+  },
+  "setu": {
+    "platform": "none",
+    "slug": null
+  },
+  "signzy": {
+    "platform": "none",
+    "slug": null
+  },
+  "leadsquared": {
+    "platform": "none",
+    "slug": null
+  },
+  "hevodata": {
+    "platform": "lever",
+    "slug": "hevodata"
+  },
+  "cogoport": {
+    "platform": "none",
+    "slug": null
+  },
+  "slintel": {
+    "platform": "greenhouse",
+    "slug": "slintel"
+  }
+}

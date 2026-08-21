@@ -1,0 +1,18 @@
+{
+  "compilerOptions": {
+    "rootDir": "scripts",
+    "outDir": "dist",
+
+    "module": "commonjs",
+    "target": "ES2022",
+    "moduleResolution": "node",
+    "ignoreDeprecations": "6.0",
+    "types": ["node"],
+
+    "esModuleInterop": true,
+    "resolveJsonModule": true,
+    "skipLibCheck": true,
+
+    "strict": true
+  }
+}
